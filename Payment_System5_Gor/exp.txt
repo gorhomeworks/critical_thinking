@@ -1,0 +1,21 @@
+Gor Topsakalyan n5
+
+Create a base class Payment with a virtual function processPayment().
+Create derived classes CashPayment, CardPayment, and OnlinePayment. 
+Ask the user to select a payment method and enter the payment amount. 
+Display an appropriate payment message. Reject invalid and negative amounts.
+
+/////////
+
+Hi,in my IW i used all 4 base principles of OOP`Encapsulation,Inheritance,Abstraction,Polymorphism.
+I also used some SOLID principles(SRP,OCP,LSP)
+i used cin validation as you teached to be clear and secure with it.
+also i separated the class declarations and implements into .h adn .cpp 
+
+for compiling code i used this line
+
+g++ -std=c++17 -Wall -Wextra -pedantic main.cpp Payment.cpp PaymentMethods.cpp -o payment.exe
+
+
+
+
